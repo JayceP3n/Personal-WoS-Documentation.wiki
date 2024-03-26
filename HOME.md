@@ -7,6 +7,3 @@ This game is a sandbox space massive multiplayer game, using the classic drag an
 
 _- Rip off from the game description lol_
 
-## Table of Contents
-* **Resources**
-* **[Parts](https://github.com/JayceP3n/Personal-WoS-Documentation/wiki/PARTS)**
