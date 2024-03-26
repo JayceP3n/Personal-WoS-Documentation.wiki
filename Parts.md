@@ -18,173 +18,68 @@ This category has the of following 7 main categories.
 ## Resources
 They are categorize from A-Z.
 
-<details>
-<summary> A </summary>
++ **A**
+  - `Alien Core`, `Aluminum`
 
-+ `Alien Core`
-+ `Aluminum`
++ **B**
+  - `Beryllium`
 
-</details>
++ **C**
+  - `Coal`, `Copper`
 
-<details>
-<summary> B </summary>
++ **D**
+  - `Dark Matter`, `Diamond`
 
-+ `Beryllium`
++ **E**
+  - `Exotic Matter`
 
-</details>
++ **F**
+  - `Flint`
 
-<details>
-<summary> C </summary>
++ **G**
+  - `Gasoline`, `Glass`, `Gold`, `Grass`
 
-+ `Coal`
-+ `Copper`
++ **H**
+  - `Helium`, `Hydrogen`
 
-</details>
++ **I**
+  - `Ice `, `Iron`
 
-<details>
-<summary> D </summary>
++ **J**
+  - `Jade`
 
-+ `Dark Matter`
-+ `Diamond`
++ **L**
+  - `Lava`, `Lead`
 
-</details>
++ **M**
+  - `Magnesium`
 
-<details>
-<summary> E </summary>
++ **N**
+  - `Neutronium`, `Nitrogen Oxide`, `Nuclear Waste`
 
-+ `Exotic Matter`
++ **O**
+  - Oil
 
-</details>
++ **P**
+  - `Perfectium`, `Petroleum`, `Plasma`, `Plastic`
 
-<details>
-<summary> F </summary>
++ **Q**
+  - `Quartz`
 
-+ `Flint`
++ **R**
+  - `Rubber`, `Ruby`
 
-</details>
++ **S**
+  - `Sand`, `Snow`, `Steam`, `Stick`, `Stone`, `Sulfur`
 
-<details>
-<summary> G </summary>
++ **T**
+  - `Titanium`
 
-+ `Gasoline`
-+ `Glass`
-+ `Gold`
-+ `Grass`
++ **U**
+- `Uranium`
 
-</details>
-
-<details>
-<summary> H </summary>
-
-+ `Helium`
-+ `Hydrogen`
-
-</details>
-
-<details>
-<summary> I </summary>
-
-+ `Ice `
-+ `Iron`
-
-</details>
-
-<details>
-<summary> J </summary>
-
-+ `Jade`
-
-</details>
-
-<details>
-<summary> L </summary>
-
-+ `Lava`
-+ `Lead`
-
-</details>
-
-<details>
-<summary> M </summary>
-
-+ `Magnesium`
-
-</details>
-
-<details>
-<summary> N </summary>
-
-+ `Neutronium`
-+ `Nitrogen Oxide`
-+ `Nuclear Waste`
-
-</details>
-
-<details>
-<summary> O </summary>
-
-+ Oil
-
-</details>
-
-<details>
-<summary> P </summary>
-
-+ `Perfectium`
-+ `Petroleum`
-+ `Plasma`
-+ `Plastic`
-
-</details>
-
-<details>
-<summary> Q </summary>
-
-+ `Quartz`
-</details>
-
-<details>
-<summary> R </summary>
-
-+ `Rubber`
-+ `Ruby`
-
-</details>
-
-<details>
-<summary> S </summary>
-
-+ `Sand`
-+ `Snow`
-+ `Steam`
-+ `Stick`
-+ `Stone`
-+ `Sulfur`
-
-</details>
-
-<details>
-<summary> T </summary>
-
-+ `Titanium`
-
-</details>
-
-<details>
-<summary> U </summary>
-
-+ `Uranium`
-
-</details>
-
-<details>
-<summary> W </summary>
-
-+ `Water`
-+ `Wood`
-
-</details>
-
++ **W**
+  - `Water`, `Wood`
 
 ***
 
