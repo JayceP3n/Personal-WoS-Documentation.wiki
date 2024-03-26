@@ -1,9 +1,12 @@
-# Waste of Space
+# Waste of Space | Half-a**ed Wiki
 ![WasteOfSpace-CharacterPic](https://github.com/JayceP3n/Personal-WoS-Documentation/assets/89710936/4143f875-abad-411f-8e97-f906342962d8)
 
-Explore a whole universe of interesting stars ranging from red giants to neutron stars. Colonize new worlds and build timeless structures across the universe, the whole universe is your sandbox! The entire universe also saves, meaning every structure you make is saved and can be interacted by other players. You can create anything from planet wide factories, space ships, dyson spheres, super structures, etc.
+_"Explore a whole 🌌universe🌌 of interesting ⭐stars⭐ ranging from red giants to neutron 🪐stars🪐. Colonize new worlds and build timeless 
+🏗️structures🏗️ across the universe, the whole universe is your sandbox! The entire universe also saves, meaning every structure you make is saved and can be interacted by other 👨‍👦‍👦players👨‍👦‍👦. You can create anything from planet wide 🏭factories🏭, 👾space ships👾, ⚫Dyson spheres🔴 , 
+🏛️super structures🏛️, etc._
 
-This game is a sandbox space massive multiplayer game, using the classic drag and drop building system and a unique crafting system.
+_This game is a sandbox space massive multiplayer game, using the classic drag and drop building system and a unique crafting system."_
 
-_- Rip off from the game description lol_
+> [!NOTE]
+> I ripped this off from the game description of  [Waste of Space [ALPHA]](https://www.roblox.com/games/4490046941/Waste-of-Space-ALPHA).
 
