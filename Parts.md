@@ -13,10 +13,76 @@ This category has the of following 7 categories.
 | [Tools](https://github.com/JayceP3n/Personal-WoS-Documentation/wiki/Parts/_edit#toolss)          |
 | [Weapons](https://github.com/JayceP3n/Personal-WoS-Documentation/wiki/Parts/_edit#weapons)       |
 
-## Resources
-<details>
+***
 
-</details>
+## Resources
+They are categorize from A-Z.
+
+### A
++ `Alien Core`
++ `Aluminum`
+### B
++ `Beryllium`
+### C
++ `Coal`
++ `Copper`
+### D
++ `Dark Matter`
++ `Diamond`
+### E
++ `Exotic Matter`
+### F
++ `Flint`
+### G
++ `Gasoline`
++ `Glass`
++ `Gold`
++ `Grass`
+### H
++ `Helium`
++ `Hydrogen`
+### I
++ `Ice `
++ `Iron`
+### J
++ `Jade`
+### L
++ `Lava`
++ `Lead`
+### M
++ `Magnesium`
+### N
++ `Neutronium`
++ `Nitrogen Oxide`
++ `Nuclear Waste`
+### O
++ Oil
+### P
++ `Perfectium`
++ `Petroleum`
++ `Plasma`
++ `Plastic`
+### Q
++ `Quartz`
+### R
++ `Rubber`
++ `Ruby`
+### S
++ `Sand`
++ `Snow`
++ `Steam`
++ `Stick`
++ `Stone`
++ `Sulfur`
+### T
++ `Titanium`
+### U
++ `Uranium`
+### W
++ `Water`
++ `Wood`
+
+***
 
 ## Templates 
 
