@@ -3,10 +3,29 @@ _"In this vast space where countless of survivors took refuge after the destruct
 # Parts
 This category has the of following 7 categories.
 
-+ **[Resources](https://github.com/JayceP3n/Personal-WoS-Documentation/wiki/PARTS/_edit#resources)**
-+ **Templates**
-+ **Electrical**
-+ **Propulsion**
-+ **Logic**
-+ **Tools**
-+ **Weapons**
+| Table of Contents |
+| :---: |
+| [Resources](https://github.com/JayceP3n/Personal-WoS-Documentation/wiki/Parts/_edit#resources)   |
+| [Templates](https://github.com/JayceP3n/Personal-WoS-Documentation/wiki/Parts/_edit#templates)   |
+| [Electrical](https://github.com/JayceP3n/Personal-WoS-Documentation/wiki/Parts/_edit#electrical) |
+| [Propulsion](https://github.com/JayceP3n/Personal-WoS-Documentation/wiki/Parts/_edit#propulsion) |
+| [Logic](https://github.com/JayceP3n/Personal-WoS-Documentation/wiki/Parts/_edit#logic)           |
+| [Tools](https://github.com/JayceP3n/Personal-WoS-Documentation/wiki/Parts/_edit#toolss)          |
+| [Weapons](https://github.com/JayceP3n/Personal-WoS-Documentation/wiki/Parts/_edit#weapons)       |
+
+## Resources
+<details>
+
+</details>
+
+## Templates 
+
+## Electrical 
+
+## Propulsion 
+
+## Logic 
+
+## Tools 
+
+## Weapons 
