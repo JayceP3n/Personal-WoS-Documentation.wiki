@@ -1,14 +1,15 @@
 # Table of Contents
 **Resources** are the main components of nearly every item in _Waste of Space_. They are mainly used as ingredients in recipes when crafting the items needed to play the game.
 
-
-+ `[Common Resources](https://github.com/JayceP3n/Personal-WoS-Documentation/wiki/PARTS/_edit#common-resources)`
-`[Biological Resources](https://github.com/JayceP3n/Personal-WoS-Documentation/wiki/INFORMATION/_edit#biological-resources)`
-`[Advanced Resources](https://github.com/JayceP3n/Personal-WoS-Documentation/wiki/INFORMATION/_edit#advanced-resources)`
-`[Manufactured Resources](https://github.com/JayceP3n/Personal-WoS-Documentation/wiki/INFORMATION/_edit#manufactured-resources)`
-`[Exotic Resources](https://github.com/JayceP3n/Personal-WoS-Documentation/wiki/INFORMATION/_edit#exotic-resources)`
-`[Unobtainable Resources](https://github.com/JayceP3n/Personal-WoS-Documentation/wiki/INFORMATION/_edit#unobtainable-resources)`
-`[Randomly Generated Resources](https://github.com/JayceP3n/Personal-WoS-Documentation/wiki/INFORMATION/_edit#randomly-generated-resources)`
+| Types of Resources |
+| --- |
+[Common Resources](https://github.com/JayceP3n/Personal-WoS-Documentation/wiki/PARTS/_edit#common-resources)
+[Biological Resources](https://github.com/JayceP3n/Personal-WoS-Documentation/wiki/INFORMATION/_edit#biological-resources)
+[Advanced Resources](https://github.com/JayceP3n/Personal-WoS-Documentation/wiki/INFORMATION/_edit#advanced-resources)
+[Manufactured Resources](https://github.com/JayceP3n/Personal-WoS-Documentation/wiki/INFORMATION/_edit#manufactured-resources)
+[Exotic Resources](https://github.com/JayceP3n/Personal-WoS-Documentation/wiki/INFORMATION/_edit#exotic-resources)
+[Unobtainable Resources](https://github.com/JayceP3n/Personal-WoS-Documentation/wiki/INFORMATION/_edit#unobtainable-resources)
+[Randomly Generated Resources](https://github.com/JayceP3n/Personal-WoS-Documentation/wiki/INFORMATION/_edit#randomly-generated-resources)
 
 ## Common Resources
 The following resources are found on most planets:
@@ -27,7 +28,7 @@ Resource | Description
 
 The following resources that randomly appear from harvesting Stone Deposits using your Pickaxe tool. They can be specifically harvested by the use of Extractors, by configuring _MaterialToExtract_ to its resource name.
 
-> [!NOTE]
+> [!IMPORTANT]
 > The resource name is case sensitive, always start with an uppercase, or else it won't work. For example: Iron, Copper, Coal, etc.
 
 + **Quartz** - Used for many electronics.
