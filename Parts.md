@@ -76,7 +76,7 @@ They are categorize from A-Z.
   - `Titanium`
 
 + **U**
-- `Uranium`
+  - `Uranium`
 
 + **W**
   - `Water`, `Wood`
