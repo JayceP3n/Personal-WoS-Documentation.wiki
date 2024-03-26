@@ -12,17 +12,19 @@ This category has the of following 7 categories.
 # Resources
 **Resources** are the main components of nearly every item in _Waste of Space_. They are mainly used as ingredients in recipes when crafting the items needed to play the game.
 
-## Table of Contents
-+ **[Common Resources](https://github.com/JayceP3n/Personal-WoS-Documentation/wiki/PARTS/_edit#common-resources)**
-+ **[Biological Resources](https://github.com/JayceP3n/Personal-WoS-Documentation/wiki/INFORMATION/_edit#biological-resources)**
-+ **[Advanced Resources](https://github.com/JayceP3n/Personal-WoS-Documentation/wiki/INFORMATION/_edit#advanced-resources)**
-+ **[Manufactured Resources](https://github.com/JayceP3n/Personal-WoS-Documentation/wiki/INFORMATION/_edit#manufactured-resources)**
-+ **[Exotic Resources](https://github.com/JayceP3n/Personal-WoS-Documentation/wiki/INFORMATION/_edit#exotic-resources)**
-+ **[Unobtainable Resources](https://github.com/JayceP3n/Personal-WoS-Documentation/wiki/INFORMATION/_edit#unobtainable-resources)**
-+ **[Randomly Generated Resources](https://github.com/JayceP3n/Personal-WoS-Documentation/wiki/INFORMATION/_edit#randomly-generated-resources)**
+| Table of Contents |
+| ----------------- |
+**1. [Common Resources](https://github.com/JayceP3n/Personal-WoS-Documentation/wiki/PARTS/_edit#common-resources)**
+**2. [Biological Resources](https://github.com/JayceP3n/Personal-WoS-Documentation/wiki/INFORMATION/_edit#biological-resources)**
+**3. [Advanced Resources](https://github.com/JayceP3n/Personal-WoS-Documentation/wiki/INFORMATION/_edit#advanced-resources)**
+**4. [Manufactured Resources](https://github.com/JayceP3n/Personal-WoS-Documentation/wiki/INFORMATION/_edit#manufactured-resources)**
+**5. [Exotic Resources](https://github.com/JayceP3n/Personal-WoS-Documentation/wiki/INFORMATION/_edit#exotic-resources)**
+**6. [Unobtainable Resources](https://github.com/JayceP3n/Personal-WoS-Documentation/wiki/INFORMATION/_edit#unobtainable-resources)**
+**7. [Randomly Generated Resources](https://github.com/JayceP3n/Personal-WoS-Documentation/wiki/INFORMATION/_edit#randomly-generated-resources)**
 
 ## Common Resources
 The following resources are found on most planets:
+
 + **Iron** - An incredibly important part for building and crafting.
 + **Copper** - One of the most important parts, as it is needed for wires. Your base should be near a copper supply.
 + **Coal** - Used for **BurnerGenerators** and **Boilers** to make **Power**.
@@ -30,9 +32,14 @@ The following resources are found on most planets:
 + **Stone** - A early game building material. It is used to make **Templates** and **Rubber**.
 + **Sand** - Can be turned to **Glass** by using a **Kiln** or burning it.
 + **Snow** - Can be melted into **Water**.
+
 ***
+
 The following resources that randomly appear from harvesting Stone Deposits using your Pickaxe tool. They can be specifically harvested by the use of Extractors, by configuring _MaterialToExtract_ to its resource name.
+
+> [!NOTE]
 > The resource name is case sensitive, always start with an uppercase, or else it won't work. For example: Iron, Copper, Coal, etc.
+
 + **Quartz** - Used for many electronics.
 + **Sulfur** - Used for many weapons. It is also useful for making **PowerCells**.
 + **Ruby** - Used for making **NightVisionGoggles**.
@@ -54,3 +61,4 @@ The following resources that randomly appear from harvesting Stone Deposits usin
 
 ## Randomly Generated Resources
 ***
+
