@@ -3,4 +3,4 @@ Explore a whole universe of interesting stars ranging from red giants to neutron
 
 This game is a sandbox space massive multiplayer game, using the classic drag and drop building system and a unique crafting system.
 
-`Rip off from the game description lol`
+_~ Rip off from the game description lol_
