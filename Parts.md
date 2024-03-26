@@ -18,75 +18,173 @@ This category has the of following 7 main categories.
 ## Resources
 They are categorize from A-Z.
 
-### A
+<details>
+<summary> A </summary>
+
 + `Alien Core`
 + `Aluminum`
-### B
+
+</details>
+
+<details>
+<summary> B </summary>
+
 + `Beryllium`
-### C
+
+</details>
+
+<details>
+<summary> C </summary>
+
 + `Coal`
 + `Copper`
-### D
+
+</details>
+
+<details>
+<summary> D </summary>
+
 + `Dark Matter`
 + `Diamond`
-### E
+
+</details>
+
+<details>
+<summary> E </summary>
+
 + `Exotic Matter`
-### F
+
+</details>
+
+<details>
+<summary> F </summary>
+
 + `Flint`
-### G
+
+</details>
+
+<details>
+<summary> G </summary>
+
 + `Gasoline`
 + `Glass`
 + `Gold`
 + `Grass`
-### H
+
+</details>
+
+<details>
+<summary> H </summary>
+
 + `Helium`
 + `Hydrogen`
-### I
+
+</details>
+
+<details>
+<summary> I </summary>
+
 + `Ice `
 + `Iron`
-### J
+
+</details>
+
+<details>
+<summary> J </summary>
+
 + `Jade`
-### L
+
+</details>
+
+<details>
+<summary> L </summary>
+
 + `Lava`
 + `Lead`
-### M
+
+</details>
+
+<details>
+<summary> M </summary>
+
 + `Magnesium`
-### N
+
+</details>
+
+<details>
+<summary> N </summary>
+
 + `Neutronium`
 + `Nitrogen Oxide`
 + `Nuclear Waste`
-### O
+
+</details>
+
+<details>
+<summary> O </summary>
+
 + Oil
-### P
+
+</details>
+
+<details>
+<summary> P </summary>
+
 + `Perfectium`
 + `Petroleum`
 + `Plasma`
 + `Plastic`
-### Q
+
+</details>
+
+<details>
+<summary> Q </summary>
+
 + `Quartz`
-### R
+</details>
+
+<details>
+<summary> R </summary>
+
 + `Rubber`
 + `Ruby`
-### S
+
+</details>
+
+<details>
+<summary> S </summary>
+
 + `Sand`
 + `Snow`
 + `Steam`
 + `Stick`
 + `Stone`
 + `Sulfur`
-### T
+
+</details>
+
+<details>
+<summary> T </summary>
+
 + `Titanium`
-### U
+
+</details>
+
+<details>
+<summary> U </summary>
+
 + `Uranium`
-### W
+
+</details>
+
+<details>
+<summary> W </summary>
+
 + `Water`
 + `Wood`
 
-<details>
-### <summary> A </summary>
-+ `Alien Core`
-+ `Aluminum`
 </details>
+
 
 ***
 
