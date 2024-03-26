@@ -12,7 +12,7 @@ This category has the of following 7 categories.
 HOME PAGE
 ***
 
-## RESOURCES
+# RESOURCES
 **Resources** are the main components of nearly every item in _Waste of Space_. They are mainly used as ingredients in recipes when crafting the items needed to play the game.
 
 ### Table of Contents
@@ -24,7 +24,7 @@ HOME PAGE
 + **Unobtainable Resources**
 + **Randomly Generated Resources**
 
-### Common Resources
+## Common Resources
 + Iron - An incredibly important part for building and crafting.
 + Copper - One of the most important parts, as it is needed for wires. Your base should be near a copper supply.
 + Coal - Used for Burner Generators and Boilers to make Power.
