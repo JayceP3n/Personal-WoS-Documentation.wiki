@@ -9,7 +9,7 @@ _"In this vast space where countless of survivors took refuge after the destruct
 * [Propulsion](https://github.com/JayceP3n/Personal-WoS-Documentation/wiki/Parts/_edit#propulsion)  
 * [Logic](https://github.com/JayceP3n/Personal-WoS-Documentation/wiki/Parts/_edit#logic)            
 * [Tools](https://github.com/JayceP3n/Personal-WoS-Documentation/wiki/Parts/_edit#toolss)           
-* |[Weapons](https://github.com/JayceP3n/Personal-WoS-Documentation/wiki/Parts/_edit#weapons)        
+* [Weapons](https://github.com/JayceP3n/Personal-WoS-Documentation/wiki/Parts/_edit#weapons)        
 
 ***
 
@@ -48,10 +48,17 @@ W | `Water`, `Wood`
 >Templates are mostly for decorations to improves ones appearance or contraptions. It can also be use for framing structures or ships. 
 
 > [!TIP] 
-> You can choose your desired [resource](https://github.com/JayceP3n/Personal-WoS-Documentation/wiki/Parts/_edit#resources) of choice to what material it should change into (Of course the ClassState[^1] has to be a solid. Just hover the resource over the template, then quickly double left-click on it. Make sure that both items are **ungroup** for it to work.
+> You can choose your desired [resource](https://github.com/JayceP3n/Personal-WoS-Documentation/wiki/Parts/_edit#resources) of choice to what material it should change into `(Of course the state of matter has to be a solid)`. Just hover the resource over the template, then quickly double left-click on it. Make sure that both items are **ungroup** for it to work.
  
 > [!NOTE]
 > All Templates of **0** malleability at default, however it can be change depending on the material that was set.
+
+| Part | Recipe | Description |
+|:---: |:---| :--- |
+| Ball | `Stone 1x` | _A ball shaped template object._
+| Blade | `Stone 1x` | _A sharp object that can pierce through objects if the material is strong and durable._
+| Cone | `Stone 1x` | _A cone shaped template object._
+| W.I.P. | |
 
 ## Electrical 
 
@@ -62,4 +69,11 @@ W | `Water`, `Wood`
 ## Tools 
 
 ## Weapons
+
+```
+Testing
+One
+Two 
+Three
+```
 
