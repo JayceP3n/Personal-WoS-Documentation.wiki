@@ -1,25 +1,20 @@
 # Plans for electronic wickedry
 
-## Test 1
+## Experiment #1
 
 ```mermaid
-stateDiagram-v2
 
-    [*] --> First
+flowchart TD
+id1([Start]) --> id2(Button)
+id2(Button) --> id4{Microcontroller}
 
-    state First {
-        [*] --> Second
+id4{Microcontroller} --> |Red| id5(Indicator Red)
+id4{Microcontroller} & id7(Power) --> |Valid| id6(Run Screen)
 
-        state Second {
-            [*] --> second
-            second --> Third
 
-            state Third {
-                [*] --> third
-                third --> [*]
-            }
-        }
-    }
+
+
+
 
 ```
 
