@@ -8,5 +8,14 @@ _"Explore a whole 🌌universe🌌 of interesting ⭐stars⭐ ranging from red g
 _This game is a sandbox space massive multiplayer game, using the classic drag and drop building system and a unique crafting system."_
 
 > [!NOTE]
-> I ripped this off from the game description of  [Waste of Space [ALPHA]](https://www.roblox.com/games/4490046941/Waste-of-Space-ALPHA).
+> Keep in mind that this Wiki is **UNOFFICIAL**. Most information here are based on existing sites.
+
+***
+
+## Cite
+> Here are the list of references I used to make this compact Wiki
+* https://www.roblox.com/games/4490046941/Waste-of-Space-ALPHA
+* https://github.com/iimurpyh/pilot-lua/wiki
+* https://wos.mawesome4ever.com/
+
 
