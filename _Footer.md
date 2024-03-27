@@ -1,1 +1,1 @@
-HOME | PREVIOUS PAGE | NEXT PAGE
+[HOME](https://github.com/JayceP3n/Personal-WoS-Documentation/wiki)
